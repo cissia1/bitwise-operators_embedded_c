@@ -10,7 +10,7 @@ Within the machine instructions for Bit-wise operators:
 - AND -->           & and ANDS
 - XOR -->           ^ and EORS
 - NOT -->           ~ and MVNS
-- Right-shift -->  >> and LSRS (shifts zeroes into the most significant bit by the number of places specified. For example, >> 3 means division by eight due, as 3 decimal places means 2^3.
+- Right-shift -->  >> and LSRS (shifts zeroes into the most significant bit by the number of places specified. For example, >> 3 means division by eight due, as 3 decimal places means 2^3.)
 - Left-shift -->   << and LSLS
 
 - For signed numbers, the LSRS works differently.
